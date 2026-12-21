@@ -6,3 +6,6 @@
   --color-primary: #4da8ff;
   --color-text-main: #f8fafc;
 }
+html {
+  scroll-behavior: smooth;
+}
