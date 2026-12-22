@@ -4,7 +4,7 @@ import { FaGithub } from "react-icons/fa6";
 function ProjectCard({ project }) {
   return (
     <article className="overflow-hidden rounded-xl border border-white/20 bg-surface">
-      <div className="aspect-video bg-white/5">
+      <div className="aspect-[16/7] bg-white/5">
         <img
           src={project.image}
           alt={`Capture d'écran de ${project.title}`}
