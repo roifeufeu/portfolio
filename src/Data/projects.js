@@ -6,8 +6,8 @@ export const projects = [
       "Application web de synchronisation et de partage de fichiers.",
     image: "/images/syncli.png",
     technologies: ["React", "JavaScript"],
-    github: "",
-    demo: "",
+    github: "https://github.com/roifeufeu/Syncli",
+    demo: "https://syncli.fr/",
   },
   {
     id: "trouvetonplat",
@@ -15,7 +15,7 @@ export const projects = [
     description: "Application web de recherche de recettes.",
     image: "/images/trouvetonplat.png",
     technologies: ["HTML", "CSS", "JavaScript"],
-    github: "",
-    demo: "",
+    github: "https://github.com/roifeufeu/TrouveTonPlat",
+    demo: "https://trouvetonplat.fr/",
   },
 ];
