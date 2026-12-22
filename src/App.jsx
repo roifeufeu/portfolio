@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import Hero from "./sections/Hero";
+import Projects from "./sections/Projects";
 
 function App() {
   return (
@@ -10,6 +11,8 @@ function App() {
         </header>
 
         <Hero />
+
+        <Projects />
       </div>
     </main>
   );
